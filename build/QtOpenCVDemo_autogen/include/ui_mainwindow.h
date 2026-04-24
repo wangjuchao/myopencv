@@ -69,7 +69,6 @@ public:
     QPushButton *btnStop;
     QLabel *labelParam;
     QLabel *labelFps;
-    QLabel *labelSource;
     QSlider *sliderParam;
     QSpacerItem *verticalSpacer_2;
     QPushButton *btnOriginalVideo;
@@ -81,6 +80,7 @@ public:
     QPushButton *btnMosaicVideo;
     QPushButton *pushButton;
     QLabel *labelVideo;
+    QLabel *labelSource;
     QMenuBar *menubar;
     QToolBar *toolBar;
     QStatusBar *statusBar;
@@ -257,11 +257,6 @@ public:
 
         verticalLayout_2->addWidget(labelFps);
 
-        labelSource = new QLabel(verticalWidget);
-        labelSource->setObjectName(QString::fromUtf8("labelSource"));
-
-        verticalLayout_2->addWidget(labelSource);
-
         sliderParam = new QSlider(verticalWidget);
         sliderParam->setObjectName(QString::fromUtf8("sliderParam"));
         sliderParam->setMinimum(1);
@@ -328,6 +323,11 @@ public:
 
         gridLayout_4->addLayout(horizontalLayout_3, 0, 0, 1, 1);
 
+        labelSource = new QLabel(tab_2);
+        labelSource->setObjectName(QString::fromUtf8("labelSource"));
+
+        gridLayout_4->addWidget(labelSource, 1, 0, 1, 1);
+
         tabWidget->addTab(tab_2, QString());
 
         gridLayout->addWidget(tabWidget, 0, 0, 1, 1);
@@ -374,9 +374,8 @@ public:
         btnOpenVideo->setText(QApplication::translate("MainWindow", "\346\211\223\345\274\200\350\247\206\351\242\221\346\226\207\344\273\266", nullptr));
         btnOpenFolder->setText(QApplication::translate("MainWindow", "\346\211\223\345\274\200\345\233\276\347\211\207\346\226\207\344\273\266\345\244\271", nullptr));
         btnStop->setText(QApplication::translate("MainWindow", "\345\201\234\346\255\242", nullptr));
-        labelParam->setText(QApplication::translate("MainWindow", "Param", nullptr));
-        labelFps->setText(QApplication::translate("MainWindow", "Fps", nullptr));
-        labelSource->setText(QApplication::translate("MainWindow", "Source", nullptr));
+        labelParam->setText(QString());
+        labelFps->setText(QString());
         btnOriginalVideo->setText(QApplication::translate("MainWindow", "\345\216\237\345\233\276", nullptr));
         btnGrayVideo->setText(QApplication::translate("MainWindow", "\347\201\260\345\272\246\345\214\226", nullptr));
         btnBlurVideo->setText(QApplication::translate("MainWindow", "\351\253\230\346\226\257\346\250\241\347\263\212", nullptr));
@@ -386,6 +385,7 @@ public:
         btnMosaicVideo->setText(QApplication::translate("MainWindow", "\351\251\254\350\265\233\345\205\213", nullptr));
         pushButton->setText(QApplication::translate("MainWindow", "\344\272\272\350\204\270\346\243\200\346\265\213\357\274\210\351\234\200\350\246\201\351\242\235\345\244\226\351\205\215\347\275\256\357\274\211", nullptr));
         labelVideo->setText(QString());
+        labelSource->setText(QString());
         tabWidget->setTabText(tabWidget->indexOf(tab_2), QApplication::translate("MainWindow", "\350\247\206\351\242\221\345\244\204\347\220\206", nullptr));
         toolBar->setWindowTitle(QApplication::translate("MainWindow", "toolBar", nullptr));
     } // retranslateUi

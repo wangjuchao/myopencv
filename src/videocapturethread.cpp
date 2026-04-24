@@ -30,6 +30,7 @@ void VideoCaptureThread::startVideoFile(const QString &videoFile)
 	start();
 }
 
+
 void VideoCaptureThread::startImageFolder(const QString &folderPath, int fps)
 {
     m_source = SOURCE_IMAGE_FOLDER;

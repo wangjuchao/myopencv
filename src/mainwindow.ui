@@ -238,21 +238,14 @@ border: 1px solid #555;</string>
              <item>
               <widget class="QLabel" name="labelParam">
                <property name="text">
-                <string>Param</string>
+                <string/>
                </property>
               </widget>
              </item>
              <item>
               <widget class="QLabel" name="labelFps">
                <property name="text">
-                <string>Fps</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="labelSource">
-               <property name="text">
-                <string>Source</string>
+                <string/>
                </property>
               </widget>
              </item>
@@ -359,6 +352,13 @@ border: 1px solid #555;</string>
            </widget>
           </item>
          </layout>
+        </item>
+        <item row="1" column="0">
+         <widget class="QLabel" name="labelSource">
+          <property name="text">
+           <string/>
+          </property>
+         </widget>
         </item>
        </layout>
       </widget>

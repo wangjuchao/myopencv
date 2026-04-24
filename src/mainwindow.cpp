@@ -21,10 +21,7 @@ MainWindow::MainWindow(QWidget *parent) :
    // 连接信号槽
     connect(ui->sliderParam, &QSlider::valueChanged, this, &MainWindow::on_sliderParam_valueChanged);
 
-	connect(m_captureThread, &VideoCaptureThread::sourceChanged,
-            this, [this](const QString &info) {
-                ui->labelSource->setText(info);
-            });
+
 }
 
 MainWindow::~MainWindow()
@@ -38,6 +35,11 @@ void MainWindow::startThreads()
     m_captureThread = new VideoCaptureThread(this);
     connect(m_captureThread, &VideoCaptureThread::fpsUpdated, 
             this, &MainWindow::onFpsUpdated);
+
+    connect(m_captureThread, &VideoCaptureThread::sourceChanged,
+        this, [this](const QString &info) {
+                ui->labelSource->setText(info);
+    });
     
     // 创建处理线程
     m_processorThread = new ImageProcessorThread(m_captureThread, this);
@@ -73,6 +75,7 @@ void MainWindow::on_btnStartCamera_clicked()
     
     ui->btnStartCamera->setEnabled(false);
     ui->btnOpenVideo->setEnabled(false);
+    ui->btnOpenFolder->setEnabled(false);
     ui->btnStop->setEnabled(true);
 }
 
