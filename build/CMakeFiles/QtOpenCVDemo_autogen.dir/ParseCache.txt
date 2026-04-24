@@ -4,3 +4,9 @@ E:/mygithub/opencv/myopencv/src/mainwindow.h
 E:/mygithub/opencv/myopencv/src/main.cpp
 E:/mygithub/opencv/myopencv/src/mainwindow.cpp
  uic:ui_mainwindow.h
+E:/mygithub/opencv/myopencv/src/imageprocessorthread.h
+ mmc:Q_OBJECT
+E:/mygithub/opencv/myopencv/src/videocapturethread.h
+ mmc:Q_OBJECT
+E:/mygithub/opencv/myopencv/src/imageprocessorthread.cpp
+E:/mygithub/opencv/myopencv/src/videocapturethread.cpp

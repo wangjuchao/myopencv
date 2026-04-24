@@ -5,6 +5,9 @@
 #include <QImage>
 #include <opencv2/opencv.hpp>
 
+#include "imageprocessorthread.h"
+#include "videocapturethread.h"
+
 QT_BEGIN_NAMESPACE
 namespace Ui { class MainWindow; }
 QT_END_NAMESPACE
@@ -31,6 +34,32 @@ private slots:
     void on_btnRotateRight_clicked();      // 右旋90度
     void on_btnFlipH_clicked();            // 水平翻转
     void on_btnFlipV_clicked();            // 垂直翻转
+	void on_btnOpenVideo_clicked();  // 打开视频文件
+	void on_btnOpenFolder_clicked();  // 打开图片文件夹（新增）
+    void on_btnStartCamera_clicked();      // 启动摄像头
+    void on_btnStop_clicked();             // 停止
+
+
+// ========== 处理模式切换 ==========
+    void on_btnOriginalVideo_clicked();
+    void on_btnGrayVideo_clicked();
+    void on_btnBlurVideo_clicked();
+    void on_btnEdgeVideo_clicked();
+    void on_btnBinaryVideo_clicked();
+    void on_btnSharpenVideo_clicked();
+    void on_btnMosaicVideo_clicked();
+
+
+
+        // 参数滑块
+    void on_sliderParam_valueChanged(int value);
+
+     // 接收处理后的帧
+    void onFrameProcessed(const QImage &image, int processTimeMs);
+    void onFpsUpdated(int fps);
+    
+
+
 
 private:
 	Ui::MainWindow *ui;
@@ -42,5 +71,11 @@ private:
  	void displayImage(const cv::Mat &image);           // 显示图像到 QLabel
     QImage cvMatToQImage(const cv::Mat &mat);          // cv::Mat 转 QImage
     cv::Mat applyBrightnessContrast(const cv::Mat &src, int brightness, int contrast);
+
+	VideoCaptureThread *m_captureThread = nullptr;
+    ImageProcessorThread *m_processorThread = nullptr;
+
+    void startThreads();
+    void stopThreads();
 };
 #endif // MAINWINDOW_H

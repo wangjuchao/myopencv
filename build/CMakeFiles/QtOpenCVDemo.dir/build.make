@@ -113,11 +113,43 @@ CMakeFiles/QtOpenCVDemo.dir/src/mainwindow.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/QtOpenCVDemo.dir/src/mainwindow.cpp.s"
 	E:\Qt\Qt5.12.8\Tools\mingw730_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\mygithub\opencv\myopencv\src\mainwindow.cpp -o CMakeFiles\QtOpenCVDemo.dir\src\mainwindow.cpp.s
 
+CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.obj: CMakeFiles/QtOpenCVDemo.dir/flags.make
+CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.obj: CMakeFiles/QtOpenCVDemo.dir/includes_CXX.rsp
+CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.obj: E:/mygithub/opencv/myopencv/src/videocapturethread.cpp
+CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.obj: CMakeFiles/QtOpenCVDemo.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\mygithub\opencv\myopencv\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.obj"
+	E:\Qt\Qt5.12.8\Tools\mingw730_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.obj -MF CMakeFiles\QtOpenCVDemo.dir\src\videocapturethread.cpp.obj.d -o CMakeFiles\QtOpenCVDemo.dir\src\videocapturethread.cpp.obj -c E:\mygithub\opencv\myopencv\src\videocapturethread.cpp
+
+CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.i"
+	E:\Qt\Qt5.12.8\Tools\mingw730_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\mygithub\opencv\myopencv\src\videocapturethread.cpp > CMakeFiles\QtOpenCVDemo.dir\src\videocapturethread.cpp.i
+
+CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.s"
+	E:\Qt\Qt5.12.8\Tools\mingw730_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\mygithub\opencv\myopencv\src\videocapturethread.cpp -o CMakeFiles\QtOpenCVDemo.dir\src\videocapturethread.cpp.s
+
+CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.obj: CMakeFiles/QtOpenCVDemo.dir/flags.make
+CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.obj: CMakeFiles/QtOpenCVDemo.dir/includes_CXX.rsp
+CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.obj: E:/mygithub/opencv/myopencv/src/imageprocessorthread.cpp
+CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.obj: CMakeFiles/QtOpenCVDemo.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\mygithub\opencv\myopencv\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.obj"
+	E:\Qt\Qt5.12.8\Tools\mingw730_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.obj -MF CMakeFiles\QtOpenCVDemo.dir\src\imageprocessorthread.cpp.obj.d -o CMakeFiles\QtOpenCVDemo.dir\src\imageprocessorthread.cpp.obj -c E:\mygithub\opencv\myopencv\src\imageprocessorthread.cpp
+
+CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.i"
+	E:\Qt\Qt5.12.8\Tools\mingw730_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\mygithub\opencv\myopencv\src\imageprocessorthread.cpp > CMakeFiles\QtOpenCVDemo.dir\src\imageprocessorthread.cpp.i
+
+CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.s"
+	E:\Qt\Qt5.12.8\Tools\mingw730_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\mygithub\opencv\myopencv\src\imageprocessorthread.cpp -o CMakeFiles\QtOpenCVDemo.dir\src\imageprocessorthread.cpp.s
+
 # Object files for target QtOpenCVDemo
 QtOpenCVDemo_OBJECTS = \
 "CMakeFiles/QtOpenCVDemo.dir/QtOpenCVDemo_autogen/mocs_compilation.cpp.obj" \
 "CMakeFiles/QtOpenCVDemo.dir/src/main.cpp.obj" \
-"CMakeFiles/QtOpenCVDemo.dir/src/mainwindow.cpp.obj"
+"CMakeFiles/QtOpenCVDemo.dir/src/mainwindow.cpp.obj" \
+"CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.obj" \
+"CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.obj"
 
 # External object files for target QtOpenCVDemo
 QtOpenCVDemo_EXTERNAL_OBJECTS =
@@ -125,6 +157,8 @@ QtOpenCVDemo_EXTERNAL_OBJECTS =
 QtOpenCVDemo.exe: CMakeFiles/QtOpenCVDemo.dir/QtOpenCVDemo_autogen/mocs_compilation.cpp.obj
 QtOpenCVDemo.exe: CMakeFiles/QtOpenCVDemo.dir/src/main.cpp.obj
 QtOpenCVDemo.exe: CMakeFiles/QtOpenCVDemo.dir/src/mainwindow.cpp.obj
+QtOpenCVDemo.exe: CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.obj
+QtOpenCVDemo.exe: CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.obj
 QtOpenCVDemo.exe: CMakeFiles/QtOpenCVDemo.dir/build.make
 QtOpenCVDemo.exe: E:/Qt/Qt5.12.8/5.12.8/mingw73_64/lib/libQt5Widgetsd.a
 QtOpenCVDemo.exe: E:/opencv/build_mingw/install/x64/mingw/lib/libopencv_gapi4120.dll.a
@@ -146,7 +180,7 @@ QtOpenCVDemo.exe: E:/opencv/build_mingw/install/x64/mingw/lib/libopencv_core4120
 QtOpenCVDemo.exe: CMakeFiles/QtOpenCVDemo.dir/linkLibs.rsp
 QtOpenCVDemo.exe: CMakeFiles/QtOpenCVDemo.dir/objects1.rsp
 QtOpenCVDemo.exe: CMakeFiles/QtOpenCVDemo.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=E:\mygithub\opencv\myopencv\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable QtOpenCVDemo.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=E:\mygithub\opencv\myopencv\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable QtOpenCVDemo.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\QtOpenCVDemo.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

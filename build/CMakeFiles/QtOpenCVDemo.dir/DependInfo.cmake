@@ -9,8 +9,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "E:/mygithub/opencv/myopencv/build/QtOpenCVDemo_autogen/mocs_compilation.cpp" "CMakeFiles/QtOpenCVDemo.dir/QtOpenCVDemo_autogen/mocs_compilation.cpp.obj" "gcc" "CMakeFiles/QtOpenCVDemo.dir/QtOpenCVDemo_autogen/mocs_compilation.cpp.obj.d"
+  "E:/mygithub/opencv/myopencv/src/imageprocessorthread.cpp" "CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.obj" "gcc" "CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.obj.d"
   "E:/mygithub/opencv/myopencv/src/main.cpp" "CMakeFiles/QtOpenCVDemo.dir/src/main.cpp.obj" "gcc" "CMakeFiles/QtOpenCVDemo.dir/src/main.cpp.obj.d"
   "E:/mygithub/opencv/myopencv/src/mainwindow.cpp" "CMakeFiles/QtOpenCVDemo.dir/src/mainwindow.cpp.obj" "gcc" "CMakeFiles/QtOpenCVDemo.dir/src/mainwindow.cpp.obj.d"
+  "E:/mygithub/opencv/myopencv/src/videocapturethread.cpp" "CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.obj" "gcc" "CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

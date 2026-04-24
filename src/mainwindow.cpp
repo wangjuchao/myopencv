@@ -11,12 +11,72 @@ MainWindow::MainWindow(QWidget *parent) :
 {
 	ui->setupUi(this);
 	
+    setWindowTitle("Qt + OpenCV 多线程实时处理");
+    resize(1400, 900);
+
+    // 参数滑块范围
+    ui->sliderParam->setRange(1, 50);
+    ui->sliderParam->setValue(15);
+
+   // 连接信号槽
+    connect(ui->sliderParam, &QSlider::valueChanged, this, &MainWindow::on_sliderParam_valueChanged);
+
+	connect(m_captureThread, &VideoCaptureThread::sourceChanged,
+            this, [this](const QString &info) {
+                ui->labelSource->setText(info);
+            });
 }
 
 MainWindow::~MainWindow()
 {
+    stopThreads();
     delete ui;
 }
+void MainWindow::startThreads()
+{
+    // 创建采集线程
+    m_captureThread = new VideoCaptureThread(this);
+    connect(m_captureThread, &VideoCaptureThread::fpsUpdated, 
+            this, &MainWindow::onFpsUpdated);
+    
+    // 创建处理线程
+    m_processorThread = new ImageProcessorThread(m_captureThread, this);
+    connect(m_processorThread, &ImageProcessorThread::frameProcessed,
+            this, &MainWindow::onFrameProcessed);
+    
+    // 启动处理线程（先启动，等待数据）
+    m_processorThread->start();
+}
+void MainWindow::stopThreads()
+{
+    if (m_captureThread) {
+        m_captureThread->stopCapture();
+        m_captureThread->wait(2000);
+        delete m_captureThread;
+        m_captureThread = nullptr;
+    }
+    
+    if (m_processorThread) {
+        m_processorThread->stopProcessing();
+        m_processorThread->wait(2000);
+        delete m_processorThread;
+        m_processorThread = nullptr;
+    }
+}
+// ========== 启动摄像头 ==========
+void MainWindow::on_btnStartCamera_clicked()
+{
+    stopThreads();
+    startThreads();
+    
+    m_captureThread->startCamera(SOURCE_CAMERA);  // 默认摄像头
+    
+    ui->btnStartCamera->setEnabled(false);
+    ui->btnOpenVideo->setEnabled(false);
+    ui->btnStop->setEnabled(true);
+}
+
+
 
 // ========== 核心转换函数：cv::Mat → QImage ==========
 QImage MainWindow::cvMatToQImage(const cv::Mat &mat)
@@ -240,3 +300,98 @@ void MainWindow::on_btnFlipV_clicked()
     cv::flip(m_currentImage, m_currentImage, 0);  // 0 = 垂直翻转
     displayImage(m_currentImage);
 }
+
+
+// ========== 打开视频文件 ==========
+void MainWindow::on_btnOpenVideo_clicked()
+{
+    QString fileName = QFileDialog::getOpenFileName(this,
+        "打开视频", "", 
+        "视频文件 (*.mp4 *.avi *.mkv *.mov);;所有文件 (*.*)");
+    
+    if (fileName.isEmpty()) return;
+    
+    stopThreads();
+    startThreads();
+    
+    m_captureThread->startVideoFile(fileName);
+    
+    ui->btnStartCamera->setEnabled(false);
+    ui->btnOpenVideo->setEnabled(false);
+    ui->btnOpenFolder->setEnabled(false);
+    ui->btnStop->setEnabled(true);
+}
+// ========== 处理模式切换 ==========
+void MainWindow::on_btnOriginalVideo_clicked()  { if (m_processorThread) m_processorThread->setProcessMode(MODE_NONE); }
+void MainWindow::on_btnGrayVideo_clicked()      { if (m_processorThread) m_processorThread->setProcessMode(MODE_GRAY); }
+void MainWindow::on_btnBlurVideo_clicked()      { if (m_processorThread) m_processorThread->setProcessMode(MODE_BLUR); }
+void MainWindow::on_btnEdgeVideo_clicked()      { if (m_processorThread) m_processorThread->setProcessMode(MODE_EDGE); }
+void MainWindow::on_btnBinaryVideo_clicked()    { if (m_processorThread) m_processorThread->setProcessMode(MODE_BINARY); }
+void MainWindow::on_btnSharpenVideo_clicked()   { if (m_processorThread) m_processorThread->setProcessMode(MODE_SHARPEN); }
+void MainWindow::on_btnMosaicVideo_clicked()    { if (m_processorThread) m_processorThread->setProcessMode(MODE_MOSAIC); }
+
+// ========== 参数调节 ==========
+void MainWindow::on_sliderParam_valueChanged(int value)
+{
+    if (m_processorThread) {
+        m_processorThread->setParam(value);
+    }
+    
+    ui->labelParam->setText(QString("参数: %1").arg(value));
+}
+// ========== 接收处理后的帧并显示 ==========
+void MainWindow::onFrameProcessed(const QImage &image, int processTimeMs)
+{
+    // 在 UI 线程中显示图像
+    QPixmap pixmap = QPixmap::fromImage(image).scaled(
+        ui->labelVideo->size(), Qt::KeepAspectRatio, Qt::SmoothTransformation);
+    
+    ui->labelVideo->setPixmap(pixmap);
+    
+    // 显示处理耗时
+    ui->statusBar->showMessage(QString("处理耗时: %1 ms").arg(processTimeMs));
+}
+
+// ========== 更新采集帧率 ==========
+void MainWindow::onFpsUpdated(int fps)
+{
+    ui->labelFps->setText(QString("采集 FPS: %1").arg(fps));
+}
+
+
+// ========== 停止 ==========
+void MainWindow::on_btnStop_clicked()
+{
+    stopThreads();
+    
+    ui->labelVideo->clear();
+    ui->labelVideo->setText("点击\"启动摄像头\"或\"打开视频\"或\"打开图片文件夹\"开始");
+    
+    ui->btnStartCamera->setEnabled(true);
+    ui->btnOpenVideo->setEnabled(true);
+    ui->btnOpenFolder->setEnabled(true);
+    ui->btnStop->setEnabled(false);
+}
+
+
+// ========== 打开图片文件夹（新增）==========
+void MainWindow::on_btnOpenFolder_clicked()
+{
+    QString folderPath = QFileDialog::getExistingDirectory(this,
+        "选择图片文件夹", "",
+        QFileDialog::ShowDirsOnly | QFileDialog::DontResolveSymlinks);
+    
+    if (folderPath.isEmpty()) return;
+    
+    stopThreads();
+    startThreads();
+    
+    // 设置 10fps 轮播，可调整
+    m_captureThread->startImageFolder(folderPath, 10);
+    
+    ui->btnStartCamera->setEnabled(false);
+    ui->btnOpenVideo->setEnabled(false);
+    ui->btnOpenFolder->setEnabled(false);
+    ui->btnStop->setEnabled(true);
+}
+

@@ -422,6 +422,22 @@ CMakeFiles/QtOpenCVDemo.dir/src/mainwindow.cpp.obj: \
  E:/opencv/build_mingw/install/include/opencv2/video.hpp \
  E:/opencv/build_mingw/install/include/opencv2/video/tracking.hpp \
  E:/opencv/build_mingw/install/include/opencv2/video/background_segm.hpp \
+ E:\mygithub\opencv\myopencv\src\imageprocessorthread.h \
+ E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtCore/QThread \
+ E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtCore/qthread.h \
+ E:/Qt/Qt5.12.8/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/future \
+ E:/Qt/Qt5.12.8/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/thread \
+ E:/Qt/Qt5.12.8/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/condition_variable \
+ E:/Qt/Qt5.12.8/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/bits/atomic_futex.h \
+ E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtCore/QMutex \
+ E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtCore/qmutex.h \
+ E:\mygithub\opencv\myopencv\src\videocapturethread.h \
+ E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtCore/QWaitCondition \
+ E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtCore/qwaitcondition.h \
+ E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtCore/QStringList \
+ E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtCore/qstringlist.h \
+ E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtCore/QElapsedTimer \
+ E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtCore/qelapsedtimer.h \
  E:/mygithub/opencv/myopencv/build/QtOpenCVDemo_autogen/include/ui_mainwindow.h \
  E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtCore/QVariant \
  E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtCore/qvariant.h \
@@ -462,6 +478,8 @@ CMakeFiles/QtOpenCVDemo.dir/src/mainwindow.cpp.obj: \
  E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtWidgets/qlayoutitem.h \
  E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtWidgets/QStatusBar \
  E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtWidgets/qstatusbar.h \
+ E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtWidgets/QTabWidget \
+ E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtWidgets/qtabwidget.h \
  E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtWidgets/QToolBar \
  E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtWidgets/qtoolbar.h \
  E:/Qt/Qt5.12.8/5.12.8/mingw73_64/include/QtWidgets/QVBoxLayout \

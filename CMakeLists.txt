@@ -23,10 +23,14 @@ find_package(OpenCV REQUIRED)
 set(SOURCES
     src/main.cpp
     src/mainwindow.cpp
+    src/videocapturethread.cpp
+    src/imageprocessorthread.cpp
 )
 
 set(HEADERS
     src/mainwindow.h
+    src/videocapturethread.h
+    src/imageprocessorthread.h
 )
 
 set(UI_FILES

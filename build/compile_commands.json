@@ -16,5 +16,17 @@
   "command": "E:\\Qt\\Qt5.12.8\\Tools\\mingw730_64\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB @CMakeFiles/QtOpenCVDemo.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\QtOpenCVDemo.dir\\src\\mainwindow.cpp.obj -c E:\\mygithub\\opencv\\myopencv\\src\\mainwindow.cpp",
   "file": "E:/mygithub/opencv/myopencv/src/mainwindow.cpp",
   "output": "CMakeFiles/QtOpenCVDemo.dir/src/mainwindow.cpp.obj"
+},
+{
+  "directory": "E:/mygithub/opencv/myopencv/build",
+  "command": "E:\\Qt\\Qt5.12.8\\Tools\\mingw730_64\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB @CMakeFiles/QtOpenCVDemo.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\QtOpenCVDemo.dir\\src\\videocapturethread.cpp.obj -c E:\\mygithub\\opencv\\myopencv\\src\\videocapturethread.cpp",
+  "file": "E:/mygithub/opencv/myopencv/src/videocapturethread.cpp",
+  "output": "CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.obj"
+},
+{
+  "directory": "E:/mygithub/opencv/myopencv/build",
+  "command": "E:\\Qt\\Qt5.12.8\\Tools\\mingw730_64\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB @CMakeFiles/QtOpenCVDemo.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\QtOpenCVDemo.dir\\src\\imageprocessorthread.cpp.obj -c E:\\mygithub\\opencv\\myopencv\\src\\imageprocessorthread.cpp",
+  "file": "E:/mygithub/opencv/myopencv/src/imageprocessorthread.cpp",
+  "output": "CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.obj"
 }
 ]

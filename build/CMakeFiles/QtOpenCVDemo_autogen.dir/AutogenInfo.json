@@ -77,9 +77,21 @@
 	"HEADERS" : 
 	[
 		[
+			"E:/mygithub/opencv/myopencv/src/imageprocessorthread.h",
+			"MU",
+			"UVLADIE3JM/moc_imageprocessorthread.cpp",
+			null
+		],
+		[
 			"E:/mygithub/opencv/myopencv/src/mainwindow.h",
 			"MU",
 			"UVLADIE3JM/moc_mainwindow.cpp",
+			null
+		],
+		[
+			"E:/mygithub/opencv/myopencv/src/videocapturethread.h",
+			"MU",
+			"UVLADIE3JM/moc_videocapturethread.cpp",
 			null
 		]
 	],
@@ -136,8 +148,14 @@
 	"SETTINGS_FILE" : "E:/mygithub/opencv/myopencv/build/CMakeFiles/QtOpenCVDemo_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
+		[
+			"E:/mygithub/opencv/myopencv/src/imageprocessorthread.cpp",
+			"MU",
+			null
+		],
 		[ "E:/mygithub/opencv/myopencv/src/main.cpp", "MU", null ],
-		[ "E:/mygithub/opencv/myopencv/src/mainwindow.cpp", "MU", null ]
+		[ "E:/mygithub/opencv/myopencv/src/mainwindow.cpp", "MU", null ],
+		[ "E:/mygithub/opencv/myopencv/src/videocapturethread.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],

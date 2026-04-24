@@ -165,6 +165,30 @@ QtOpenCVDemo_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\QtOpenCVDemo.dir\build.make CMakeFiles/QtOpenCVDemo.dir/QtOpenCVDemo_autogen/mocs_compilation.cpp.s
 .PHONY : QtOpenCVDemo_autogen/mocs_compilation.cpp.s
 
+src/imageprocessorthread.obj: src/imageprocessorthread.cpp.obj
+.PHONY : src/imageprocessorthread.obj
+
+# target to build an object file
+src/imageprocessorthread.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\QtOpenCVDemo.dir\build.make CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.obj
+.PHONY : src/imageprocessorthread.cpp.obj
+
+src/imageprocessorthread.i: src/imageprocessorthread.cpp.i
+.PHONY : src/imageprocessorthread.i
+
+# target to preprocess a source file
+src/imageprocessorthread.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\QtOpenCVDemo.dir\build.make CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.i
+.PHONY : src/imageprocessorthread.cpp.i
+
+src/imageprocessorthread.s: src/imageprocessorthread.cpp.s
+.PHONY : src/imageprocessorthread.s
+
+# target to generate assembly for a file
+src/imageprocessorthread.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\QtOpenCVDemo.dir\build.make CMakeFiles/QtOpenCVDemo.dir/src/imageprocessorthread.cpp.s
+.PHONY : src/imageprocessorthread.cpp.s
+
 src/main.obj: src/main.cpp.obj
 .PHONY : src/main.obj
 
@@ -213,6 +237,30 @@ src/mainwindow.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\QtOpenCVDemo.dir\build.make CMakeFiles/QtOpenCVDemo.dir/src/mainwindow.cpp.s
 .PHONY : src/mainwindow.cpp.s
 
+src/videocapturethread.obj: src/videocapturethread.cpp.obj
+.PHONY : src/videocapturethread.obj
+
+# target to build an object file
+src/videocapturethread.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\QtOpenCVDemo.dir\build.make CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.obj
+.PHONY : src/videocapturethread.cpp.obj
+
+src/videocapturethread.i: src/videocapturethread.cpp.i
+.PHONY : src/videocapturethread.i
+
+# target to preprocess a source file
+src/videocapturethread.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\QtOpenCVDemo.dir\build.make CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.i
+.PHONY : src/videocapturethread.cpp.i
+
+src/videocapturethread.s: src/videocapturethread.cpp.s
+.PHONY : src/videocapturethread.s
+
+# target to generate assembly for a file
+src/videocapturethread.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\QtOpenCVDemo.dir\build.make CMakeFiles/QtOpenCVDemo.dir/src/videocapturethread.cpp.s
+.PHONY : src/videocapturethread.cpp.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -226,12 +274,18 @@ help:
 	@echo ... QtOpenCVDemo_autogen/mocs_compilation.obj
 	@echo ... QtOpenCVDemo_autogen/mocs_compilation.i
 	@echo ... QtOpenCVDemo_autogen/mocs_compilation.s
+	@echo ... src/imageprocessorthread.obj
+	@echo ... src/imageprocessorthread.i
+	@echo ... src/imageprocessorthread.s
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s
 	@echo ... src/mainwindow.obj
 	@echo ... src/mainwindow.i
 	@echo ... src/mainwindow.s
+	@echo ... src/videocapturethread.obj
+	@echo ... src/videocapturethread.i
+	@echo ... src/videocapturethread.s
 .PHONY : help
 
 
