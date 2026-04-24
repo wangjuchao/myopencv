@@ -1,0 +1,20 @@
+[
+{
+  "directory": "E:/mygithub/opencv/myopencv/build",
+  "command": "E:\\Qt\\Qt5.12.8\\Tools\\mingw730_64\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB @CMakeFiles/QtOpenCVDemo.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\QtOpenCVDemo.dir\\QtOpenCVDemo_autogen\\mocs_compilation.cpp.obj -c E:\\mygithub\\opencv\\myopencv\\build\\QtOpenCVDemo_autogen\\mocs_compilation.cpp",
+  "file": "E:/mygithub/opencv/myopencv/build/QtOpenCVDemo_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/QtOpenCVDemo.dir/QtOpenCVDemo_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "E:/mygithub/opencv/myopencv/build",
+  "command": "E:\\Qt\\Qt5.12.8\\Tools\\mingw730_64\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB @CMakeFiles/QtOpenCVDemo.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\QtOpenCVDemo.dir\\src\\main.cpp.obj -c E:\\mygithub\\opencv\\myopencv\\src\\main.cpp",
+  "file": "E:/mygithub/opencv/myopencv/src/main.cpp",
+  "output": "CMakeFiles/QtOpenCVDemo.dir/src/main.cpp.obj"
+},
+{
+  "directory": "E:/mygithub/opencv/myopencv/build",
+  "command": "E:\\Qt\\Qt5.12.8\\Tools\\mingw730_64\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB @CMakeFiles/QtOpenCVDemo.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\QtOpenCVDemo.dir\\src\\mainwindow.cpp.obj -c E:\\mygithub\\opencv\\myopencv\\src\\mainwindow.cpp",
+  "file": "E:/mygithub/opencv/myopencv/src/mainwindow.cpp",
+  "output": "CMakeFiles/QtOpenCVDemo.dir/src/mainwindow.cpp.obj"
+}
+]

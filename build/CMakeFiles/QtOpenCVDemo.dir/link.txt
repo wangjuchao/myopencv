@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\QtOpenCVDemo.dir/objects.a
+E:\Qt\Qt5.12.8\Tools\mingw730_64\bin\ar.exe qc CMakeFiles\QtOpenCVDemo.dir/objects.a @CMakeFiles\QtOpenCVDemo.dir\objects1.rsp
+E:\Qt\Qt5.12.8\Tools\mingw730_64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\QtOpenCVDemo.dir/objects.a -Wl,--no-whole-archive -o QtOpenCVDemo.exe -Wl,--out-implib,libQtOpenCVDemo.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\QtOpenCVDemo.dir\linkLibs.rsp

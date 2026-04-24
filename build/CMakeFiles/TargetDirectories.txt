@@ -1,0 +1,4 @@
+E:/mygithub/opencv/myopencv/build/CMakeFiles/QtOpenCVDemo.dir
+E:/mygithub/opencv/myopencv/build/CMakeFiles/edit_cache.dir
+E:/mygithub/opencv/myopencv/build/CMakeFiles/rebuild_cache.dir
+E:/mygithub/opencv/myopencv/build/CMakeFiles/QtOpenCVDemo_autogen.dir

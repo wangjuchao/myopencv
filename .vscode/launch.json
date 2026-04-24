@@ -1,0 +1,32 @@
+// 调试配置
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Qt+OpenCV",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/QtOpenCVDemo.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/build",
+            "environment": [
+                {
+                    "name": "PATH",
+                    "value": "E:/Qt/Qt5.12.8/5.12.8/mingw73_64/bin;E:/opencv/build_mingw/install/x64/mingw/bin;${env:PATH}"
+                }
+            ],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "E:/Qt/Qt5.12.8/Tools/mingw730_64/bin/gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "visualizerFile": "c:\\Users\\PC\\AppData\\Roaming\\Code\\User\\workspaceStorage\\fd4372bad6f6488f78f296d3d6fc446f\\tonka3000.qtvsctools\\qt.natvis.xml"
+        }
+    ]
+}
